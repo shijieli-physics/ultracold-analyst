@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=65.5", "wheel", "Cython>=3.0", "numpy>=2.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ultracold-analyst"
+dynamic = ["version"]
+description = "Single-atom event correlations, spatial distributions and helium-4 trap models"
+readme = "README.md"
+authors = [{name = "Shijie Li"}]
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "scipy>=1.13"]
+
+[project.optional-dependencies]
+gui = ["matplotlib>=3.8", "PySide6>=6.8", "pyqtgraph>=0.13.7", "PyOpenGL>=3.1.7"]
+
+[project.gui-scripts]
+ultracold-analyst = "ultracold_analyst.app:main"
+
+[project.scripts]
+uca-demo = "ultracold_analyst.demo:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["ultracold_analyst"]
+
+[tool.setuptools.dynamic]
+version = {attr = "ultracold_analyst.__version__"}
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E9", "F"]

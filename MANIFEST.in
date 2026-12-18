@@ -1,0 +1,6 @@
+include src/ultracold_analyst/g2core1.pyx
+include AUTHORS.md CONTRIBUTING.md
+recursive-include docs *.md *.png
+recursive-include tests *.py
+prune build
+global-exclude *.so *.pyd *.dll *.exe *.cpp *.pyc .DS_Store
