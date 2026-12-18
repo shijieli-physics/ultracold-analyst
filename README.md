@@ -1,12 +1,12 @@
 # UltraCold Analyst
 
-**Shijie Li** · Public preview 0.1.0a1
+**Shijie Li** · Public preview 0.1.0a1 · [MIT License](LICENSE)
 
 How can two clouds have identical arrival-time and position histograms but different pair correlations?
 
 UltraCold Analyst reads single-atom events, measures second-order correlations and fits spatial and time-of-flight distributions. The desktop app also models crossed optical dipole traps and estimates correlation contrast for thermal helium-4. All four tools run offline.
 
-This preview includes synthetic examples only. A license has not yet been selected for this public repository.
+All examples use synthetic data.
 
 ![G2Processor showing a peak in the first time bin of a synthetic dataset](docs/desktop.png)
 
